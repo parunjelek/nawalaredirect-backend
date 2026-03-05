@@ -21,6 +21,7 @@ const allowedOrigins = (process.env.ALLOWED_ORIGINS || '')
   .map(s => s.trim())
   .filter(Boolean);
 
+console.log('ALLOWED_ORIGINS:', allowedOrigins);
 app.use(cors({
   origin: (origin, callback) => {
     // Izinkan request tanpa origin (curl, server-to-server)
